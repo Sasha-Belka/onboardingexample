@@ -32,6 +32,7 @@ final class BaseButton: UIButton {
         setTitle(model.title, for: .normal)
         primaryActionClosure = model.action
         setBackgroundImage(.resizableImage(with: .button), for: .normal)
+        setBackgroundImage(.resizableImage(with: .button.withAlphaComponent(0.5)), for: .highlighted)
         setBackgroundImage(.resizableImage(with: .white), for: .disabled)
     }
     
@@ -41,6 +42,7 @@ final class BaseButton: UIButton {
         backgroundColor = .clear
         setTitleColor(.white, for: .normal)
         setTitleColor(.textGray, for: .disabled)
+        setTitleColor(.textGray.withAlphaComponent(0.5), for: .highlighted)
         titleLabel?.font = .systemFont(ofSize: 17, weight: .semibold)
         layer.cornerRadius = 24
         layer.masksToBounds = true

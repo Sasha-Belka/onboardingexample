@@ -20,7 +20,7 @@ final class PremiumViewController: UIViewController, IPremiumViewController {
     
     // UI elements
     private let backgroundImageView: UIImageView = UIImageView()
-    private let closeButton: UIButton = UIButton()
+    private let closeButton: UIButton = UIButton(type: .system)
     private let titleLabel: UILabel = UILabel()
     private let subtitleLabel: UILabel = UILabel()
     private let startButton: BaseButton = BaseButton()
@@ -98,6 +98,7 @@ final class PremiumViewController: UIViewController, IPremiumViewController {
     private func setupCloseButton() {
         view.addSubview(closeButton)
         closeButton.setImage(.icClose, for: .normal)
+        closeButton.tintColor = .text
         closeButton.primaryActionClosure = { self.dismiss(animated: true ) }
         
         closeButton.snp.makeConstraints {
