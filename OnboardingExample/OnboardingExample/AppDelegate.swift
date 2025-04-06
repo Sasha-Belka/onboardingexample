@@ -17,6 +17,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
         let window: UIWindow = UIWindow(frame: UIScreen.main.bounds)
         self.window = window
+        
+        Task {
+            await SubscriptionService.shared.requestProducts()
+            await SubscriptionService.shared.updateSubscriptionStatus()
+        }
+        
+        SubscriptionService.shared.startTransactionListener()
+        
         flowCoordinator = FlowCoordinator(window: window)
         flowCoordinator?.start()
         
