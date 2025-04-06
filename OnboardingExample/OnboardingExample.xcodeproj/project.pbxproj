@@ -8,10 +8,14 @@
 
 /* Begin PBXBuildFile section */
 		8BFE12072D9F2800008A01D5 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8BFE12062D9F2800008A01D5 /* SnapKit */; };
+		8BFE12512DA1BDED008A01D5 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8BFE12502DA1BDED008A01D5 /* StoreKit.framework */; };
+		8BFE12532DA1BE92008A01D5 /* OnboardingExampleStoreKitConfiguration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 8BFE12522DA1BE92008A01D5 /* OnboardingExampleStoreKitConfiguration.storekit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8BFE11952D9ED777008A01D5 /* OnboardingExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OnboardingExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BFE12502DA1BDED008A01D5 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		8BFE12522DA1BE92008A01D5 /* OnboardingExampleStoreKitConfiguration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = OnboardingExampleStoreKitConfiguration.storekit; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -41,6 +45,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8BFE12072D9F2800008A01D5 /* SnapKit in Frameworks */,
+				8BFE12512DA1BDED008A01D5 /* StoreKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -50,7 +55,9 @@
 		8BFE118C2D9ED777008A01D5 = {
 			isa = PBXGroup;
 			children = (
+				8BFE12522DA1BE92008A01D5 /* OnboardingExampleStoreKitConfiguration.storekit */,
 				8BFE11972D9ED777008A01D5 /* OnboardingExample */,
+				8BFE124F2DA1BDED008A01D5 /* Frameworks */,
 				8BFE11962D9ED777008A01D5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,6 +68,14 @@
 				8BFE11952D9ED777008A01D5 /* OnboardingExample.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8BFE124F2DA1BDED008A01D5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8BFE12502DA1BDED008A01D5 /* StoreKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -131,6 +146,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8BFE12532DA1BE92008A01D5 /* OnboardingExampleStoreKitConfiguration.storekit in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -154,6 +170,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YQQDGCATLL;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = OnboardingExample/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -166,7 +183,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = example.OnboardingExample;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cabanGameStudio.cuttyAlias;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -181,6 +198,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YQQDGCATLL;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = OnboardingExample/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -193,7 +211,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = example.OnboardingExample;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cabanGameStudio.cuttyAlias;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
